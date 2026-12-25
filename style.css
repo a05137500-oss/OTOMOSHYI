@@ -49,7 +49,7 @@ html {
   overflow-x: clip;
   background: var(--bg);
 }
-html.is-locked, html.is-locked body { overflow: hidden; }
+
 
 body {
   margin: 0;
@@ -1956,11 +1956,11 @@ button { -webkit-tap-highlight-color: transparent; }
 .product-modal__panel {
   position: absolute;
   left: 0; right: 0; bottom: 0;
-  max-height: 92dvh;
+  max-height: 92vh;
   display: grid;
   grid-template-columns: 1fr;
   overflow-y: auto;
-  overscroll-behavior: contain;
+  
   border-radius: 28px 28px 0 0;
   border-bottom: 0;
   background: linear-gradient(165deg, rgba(24, 24, 31, .97) 0%, rgba(12, 12, 16, .97) 100%);
