@@ -2116,4 +2116,16 @@ section[id], main [id] { scroll-margin-top: calc(var(--header-h) + 16px); }
   .js-anim [data-reveal] { opacity: 1; transform: none; }
   .engine-stage__hint { display: none; }
 }
+@media (min-width: 768px) {
+  .product-modal.is-open .product-modal__panel {
+    display: block !important;
+    max-height: 88vh !important;
+    overflow-y: auto !important;
+  }
+
+  .product-modal.is-open .product-modal__panel > * {
+    max-height: none !important;
+    overflow: visible !important;
+  }
+}
 
